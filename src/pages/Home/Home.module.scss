@@ -1,0 +1,85 @@
+/* src/pages/Home/Home.module.scss */
+
+.home-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.hero {
+    text-align: center;
+    margin-bottom: 50px;
+
+    h1 {
+        font-size: 2.5rem;
+        color: #2c3e50;
+        margin-bottom: 15px;
+        font-weight: 700;
+    }
+
+    p {
+        font-size: 1.1rem;
+        color: #7f8c8d;
+        max-width: 700px;
+        margin: 0 auto;
+    }
+}
+
+/* Layout dạng lưới chia cột tự động */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+/* Hiệu ứng đổ bóng và hover cho từng Card bài tập */
+.card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 25px;
+    text-decoration: none;
+    color: inherit;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #eef2f5;
+
+    &:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 12px 20px rgba(0, 123, 255, 0.1);
+        border-color: #007bff;
+
+        .card-action {
+            color: #0056b3;
+        }
+    }
+}
+
+.card-icon {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.card-title {
+    font-size: 1.25rem;
+    color: #34495e;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.card-desc {
+    font-size: 0.95rem;
+    color: #95a5a6;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    flex-grow: 1;
+    /* Đẩy action link xuống dưới cùng để các card đều nhau */
+}
+
+.card-action {
+    font-size: 0.9rem;
+    color: #007bff;
+    font-weight: 600;
+    transition: color 0.2s;
+}

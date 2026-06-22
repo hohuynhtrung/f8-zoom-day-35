@@ -1,0 +1,111 @@
+.profile-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 20px;
+
+    h1 {
+        text-align: center;
+        color: #2c3e50;
+        margin-bottom: 40px;
+        font-weight: 700;
+    }
+}
+
+.loading {
+    text-align: center;
+    color: #7f8c8d;
+    font-size: 1.2rem;
+    font-weight: 500;
+    padding: 50px 0;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.user-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.profile-card {
+    background-color: #ffffff;
+    border-radius: 14px;
+    border: 1px solid #eef2f5;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+    overflow: hidden;
+    transition: all 0.3s ease;
+
+    &:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+    }
+}
+
+.card-header {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    padding: 25px 20px;
+    text-align: center;
+
+    .avatar {
+        width: 60px;
+        height: 60px;
+        background-color: #007bff;
+        color: #ffffff;
+        font-size: 1.6rem;
+        font-weight: 700;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 12px auto;
+        box-shadow: 0 4px 8px rgba(0, 123, 255, 0.2);
+    }
+
+    h2 {
+        font-size: 1.2rem;
+        color: #2c3e50;
+        margin: 0 0 4px 0;
+        font-weight: 600;
+    }
+
+    p {
+        font-size: 0.85rem;
+        color: #7f8c8d;
+        margin: 0;
+    }
+}
+
+.card-body {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.info-item {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    font-size: 0.9rem;
+
+    .label {
+        font-weight: 600;
+        color: #95a5a6;
+        text-transform: uppercase;
+        font-size: 0.75rem;
+        letter-spacing: 0.5px;
+    }
+
+    .value {
+        color: #34495e;
+        word-break: break-all;
+    }
+}

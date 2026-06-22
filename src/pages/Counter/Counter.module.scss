@@ -1,0 +1,97 @@
+/* Thư mục: src/pages/Counter/Counter.module.scss */
+
+.counter-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 60vh;
+    padding: 20px;
+
+    h1 {
+        font-size: 2rem;
+        color: #2c3e50;
+        margin-bottom: 20px;
+        font-weight: 700;
+    }
+}
+
+.box {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    border: 1px solid #eef2f5;
+    text-align: center;
+    min-width: 320px;
+
+    h2 {
+        font-size: 4.5rem;
+        font-weight: 700;
+        margin: 0 0 30px 0;
+        transition: color 0.3s ease;
+    }
+
+    button {
+        border: none;
+        outline: none;
+        padding: 12px 24px;
+        font-size: 1rem;
+        font-weight: 600;
+        border-radius: 8px;
+        cursor: pointer;
+        margin: 0 8px;
+        transition: all 0.2s ease-in-out;
+        background-color: #f1f3f5;
+        color: #495057;
+
+        &:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+
+        &:active {
+            transform: translateY(0);
+        }
+    }
+
+    button:nth-of-type(1) {
+        background-color: #e63946;
+        color: #ffffff;
+
+        &::before {
+            content: "−";
+            font-weight: bold;
+        }
+
+        &:hover {
+            background-color: #cb202d;
+            box-shadow: 0 4px 12px rgba(230, 57, 70, 0.3);
+        }
+    }
+
+    button:nth-of-type(2) {
+        background-color: #6c757d;
+        color: #ffffff;
+
+        &:hover {
+            background-color: #5a6268;
+            box-shadow: 0 4px 12px rgba(108, 117, 125, 0.3);
+        }
+    }
+
+    button:nth-of-type(3) {
+        background-color: #2da35e;
+        color: #ffffff;
+
+        &::before {
+            content: "+";
+            font-weight: bold;
+        }
+
+        &:hover {
+            background-color: #218648;
+            box-shadow: 0 4px 12px rgba(42, 157, 143, 0.3);
+        }
+    }
+}
